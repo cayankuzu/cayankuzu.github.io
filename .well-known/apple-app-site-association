@@ -19,6 +19,14 @@
           {
             "/": "/WMatch_web/auth/reset-password/*",
             "comment": "WMatch password reset page (Supabase redirect target)"
+          },
+          {
+            "/": "/WMatch_web/share",
+            "comment": "WMatch share preview, without the trailing slash"
+          },
+          {
+            "/": "/WMatch_web/share/*",
+            "comment": "WMatch share preview: the app opens the shared title"
           }
         ]
       }
